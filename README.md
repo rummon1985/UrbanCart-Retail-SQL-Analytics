@@ -28,7 +28,7 @@ This project includes 24 SQL analyses covering sales performance, customer behav
 
 The complete SQL source file demonstrates the use of JOINs, CTEs, aggregation functions, date functions, conditional logic, and self-joins.
 
-[View Complete UrbanCart SQL Queries](UrbanChartSQL.sql)
+[View Complete UrbanCart SQL Queries](UrbanCartSQL.sql)
 
 ---
 
