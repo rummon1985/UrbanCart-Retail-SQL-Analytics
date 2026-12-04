@@ -12,13 +12,15 @@ The objective is to transform transactional retail data into meaningful business
 
 ---
 
+
 ## Database Schema & Entity Relationship Diagram (ERD)
 
-The UrbanCart database consists of five interconnected tables representing customers, products, orders, order items, and payments.
+The UrbanCart database consists of five interconnected tables that organize customer information, product details, orders, purchased items, and payment records.
 
-The diagram illustrates the relationships between these tables and how data is connected for retail sales and customer analytics.
+The Entity Relationship Diagram illustrates how primary and foreign keys connect these tables, enabling SQL analysis of sales performance, customer purchasing behavior, inventory management, and payment trends.
 
-![UrbanCart ERD Diagram](UrbanCart-Slides/Urbancart-ERD-Diagram.png)
+![UrbanCart Entity Relationship Diagram](UrbanCart-Slides/Urbancart_ER_Diagram.png)
+
 
 ---
 
