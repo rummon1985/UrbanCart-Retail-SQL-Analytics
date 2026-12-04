@@ -16,9 +16,22 @@ The objective is to transform transactional retail data into meaningful business
 
 The UrbanCart database consists of five interconnected tables representing customers, products, orders, order items, and payments.
 
-The ERD illustrates the relationships between these tables and how data is connected for retail sales and customer analytics.
+The diagram illustrates the relationships between these tables and how data is connected for retail sales and customer analytics.
 
 ![UrbanCart ERD Diagram](UrbanCart-Slides/Urbancart-ERD-Diagram.png)
+
+---
+
+## SQL Source Code
+
+This project includes 24 SQL analyses covering sales performance, customer behavior, inventory management, payment methods, and operational reporting.
+
+The complete SQL source file demonstrates the use of JOINs, CTEs, aggregation functions, date functions, conditional logic, and self-joins.
+
+[View Complete UrbanCart SQL Queries](UrbanChartSQL.sql)
+
+---
+
 
 
 ## Tools & Technologies
