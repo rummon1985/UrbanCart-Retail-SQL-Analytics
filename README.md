@@ -24,6 +24,16 @@ The Entity Relationship Diagram illustrates how primary and foreign keys connect
 
 ---
 
+## Dataset
+
+The UrbanCart project uses five interconnected retail datasets containing customer information, product details, order transactions, purchased items, and payment records.
+
+The datasets are organized in the repository's Data Folder and are used for SQL-based analysis of sales performance, customer behavior, inventory, and payment trends.
+
+[View UrbanCart Datasets](Data%20Folder/)
+
+---
+
 ## SQL Source Code
 
 This project includes 24 SQL analyses covering sales performance, customer behavior, inventory management, payment methods, and operational reporting.
