@@ -11,6 +11,11 @@ Using PostgreSQL and pgAdmin 4, this project explores 24 business questions thro
 The objective is to transform transactional retail data into meaningful business insights that support sales optimization, customer engagement, inventory planning, and operational decision-making.
 
 ---
+## Database Schema & Entity Relationship Diagram (ERD)
+
+The UrbanCart database consists of five interconnected tables that store customer information, product details, orders, order items, and payment records.
+
+![UrbanCart Database ERD](UrbanCart-Slides/UrbanCart_ERD_GitHub.jpg)
 
 ## Tools & Technologies
 
